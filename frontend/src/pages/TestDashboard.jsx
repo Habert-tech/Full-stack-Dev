@@ -12,9 +12,9 @@ export default function TestDashboard() {
     <div style={{ padding: '50px', textAlign: 'center' }}>
       <h1>🎉 You made it to the Test Dashboard!</h1>
       <p>You have successfully navigated through the auth flow.</p>
-      <button onClick={handleLogout} style={{ padding: '10px 20px', marginTop: '20px', cursor: 'pointer' }}>
+      <button onClick={handleLogout} style={{ padding: '15px 25px', marginTop: '20px', cursor: 'pointer' }}>
         Logout
       </button>
     </div>
-  );
+
 }
